@@ -17,11 +17,27 @@ Structured study notes, Python implementations, and daily progress tracking acro
 
 ---
 
+## Shipping & Maritime Python Projects
+
+| Tool | Scope | Verification |
+| :--- | :--- | :--- |
+| [3-Way PO & Invoice Reconciliation Engine](./shipping-projects/po-invoice-reconciliation/reconcile_3way.py) | Matches PO, B/L / Packing List receipt & commercial invoice lines (`QTY_MISMATCH`, `PRICE_VARIANCE`, tolerances) | [Unit Tests](./tests/test_reconcile_3way.py) |
+| [Voyage Charter TCE & EU-ETS Simulator](./shipping-projects/voyage-tce-eu-ets-simulator/tce_eu_ets_simulator.py) | Models bunker burn (`VLSFO` / `MGO` / `Bio-LNG`), intra/extra-EU carbon scope & net TCE (`EUR/day`) | [Unit Tests](./tests/test_tce_eu_ets_simulator.py) |
+| [Container Demurrage Tracker](./shipping-projects/container-demurrage-tracker/demurrage_tracker.py) | Computes port free-time expiration (calendar vs. weekend exclusion) & accrued D&D exposure | [Unit Tests](./tests/test_demurrage_tracker.py) |
+
+---
+
 ## Repository Structure
 
 ```text
 ai-learning-log/
 ├── README.md
+├── .github/workflows/ci.yml
+├── shipping-projects/
+│   ├── container-demurrage-tracker/
+│   ├── po-invoice-reconciliation/
+│   └── voyage-tce-eu-ets-simulator/
+├── tests/
 ├── elements-of-ai/
 │   ├── intro-to-ai/
 │   │   └── chapter-01-what-is-ai.md
@@ -34,7 +50,7 @@ ai-learning-log/
 ├── anthropic-academy/
 │   └── README.md
 └── daily-log/
-    └── 2026-11-22.md
+    └── 2026-11-30.md
 ```
 
 ---
