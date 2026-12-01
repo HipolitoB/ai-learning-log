@@ -10,6 +10,7 @@ Structured notes, prompt design patterns, and small validation experiments from 
 | AI Fluency for Small Businesses | Operational AI workflows, customer data, and risk/value trade-offs via 4Ds | Completed (ID `1eafe614b7fb90a973ec315193f9b52d`) | `_badge earned_` |
 | Introduction to Evals | LLM judges, calibration, traffic distribution, `unknown` verdicts & regression CI | Completed (ID `7690e4492bbc6a5f7a981676c9afead5`) | [Production Evals & LLM Judges](evals/production-evals-and-llm-judges.md) |
 | Building with the Claude API | Prompting, `usage` token accounting, prompt caching, code execution & Files API, tool use, RAG, agents & MCP | Completed (ID `6c73d3fa-84ec-4a34-b5ce-206a8fc1fbb6`) | [Badge](https://academy.claude.com/badges/6c73d3fa-84ec-4a34-b5ce-206a8fc1fbb6) · [Lesson 44: Caching Rules](claude-api/api-lesson-44-rules-of-prompt-caching.md) · [Lesson 45: Caching in Action](claude-api/api-lesson-45-prompt-caching-in-action.md) · [Lesson 46: Code Execution & Files API](claude-api/api-lesson-46-code-execution-and-files-api.md) |
+| Building Effective Human-Agent Teams (Beta) | Human-agent collaboration workflows, delegation boundaries & operational evals | Completed (Dec 1, 2026) | `_badge earned on academy.claude.com_` |
 | Claude 101 / Prompt Engineering | Clear instructions, XML tags, few-shot examples & verification | In Progress | `_notes pending_` |
 
 ## Experiment Checklist
