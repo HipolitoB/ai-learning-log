@@ -28,5 +28,6 @@ jobs:
           python shipping-projects/container-demurrage-tracker/demurrage_tracker.py
           python shipping-projects/voyage-tce-eu-ets-simulator/tce_eu_ets_simulator.py
           python shipping-projects/po-invoice-reconciliation/reconcile_3way.py
+          python shipping-projects/charterparty-rfq-validator/charterparty_validator.py
           python elements-of-ai/building-ai/ch01-optimization/ex01_pineapple_routes.py
           python elements-of-ai/building-ai/ch01-optimization/ex02_pineapple_emissions.py
