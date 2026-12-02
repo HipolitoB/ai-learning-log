@@ -24,6 +24,7 @@ Structured study notes, Python implementations, and daily progress tracking acro
 
 | Tool | Scope | Verification |
 | :--- | :--- | :--- |
+| [AI Charterparty / RFQ Pre-Audit Validator](./shipping-projects/charterparty-rfq-validator/charterparty_validator.py) | JSON-schema, UN/LOCODE, Incoterms® 2020 (`CIP`/`CIF` 110%), & EU-ETS pre-audit checks | [Unit Tests](./tests/test_charterparty_validator.py) |
 | [3-Way PO & Invoice Reconciliation Engine](./shipping-projects/po-invoice-reconciliation/reconcile_3way.py) | Matches PO, B/L / Packing List receipt & commercial invoice lines (`QTY_MISMATCH`, `PRICE_VARIANCE`, tolerances) | [Unit Tests](./tests/test_reconcile_3way.py) |
 | [Voyage Charter TCE & EU-ETS Simulator](./shipping-projects/voyage-tce-eu-ets-simulator/tce_eu_ets_simulator.py) | Models bunker burn (`VLSFO` / `MGO` / `Bio-LNG`), intra/extra-EU carbon scope & net TCE (`EUR/day`) | [Unit Tests](./tests/test_tce_eu_ets_simulator.py) |
 | [Container Demurrage Tracker](./shipping-projects/container-demurrage-tracker/demurrage_tracker.py) | Computes port free-time expiration (calendar vs. weekend exclusion) & accrued D&D exposure | [Unit Tests](./tests/test_demurrage_tracker.py) |
