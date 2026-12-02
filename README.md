@@ -13,7 +13,7 @@ Structured study notes, Python implementations, and daily progress tracking acro
 | **Elements of AI — Introduction to AI** | AI fundamentals, search, probability, ML & ethics | In Progress (Ch. 1 Complete) | [Chapter 1 Notes](./elements-of-ai/intro-to-ai/chapter-01-what-is-ai.md) |
 | **Elements of AI — Building AI** | Optimization, Hill Climbing, ML & Python exercises | In Progress (Ch. 1 Complete) | [Ch. 1 Optimization](./elements-of-ai/building-ai/ch01-optimization/) |
 | **IBM SkillsBuild** | Applied AI, data analytics & enterprise foundations | Planned / In Progress | [IBM SkillsBuild Tracker](./ibm-skillsbuild/README.md) |
-| **Anthropic Academy** | Prompt engineering, human-agent teams, structured outputs & AI workflows | 5 Badges Completed (Claude API 67/67) | [Anthropic Academy Tracker](./anthropic-academy/README.md) |
+| **Anthropic Academy** | Prompt engineering, tool use, Claude Code CLI, human-agent teams & evals | 7 Badges Completed (Claude API 67/67) | [Anthropic Academy Tracker](./anthropic-academy/README.md) |
 | **Port Virtual Lab (PVL — Escola Europea)** | Click & Cargo ERP, Incoterms® 2020, 110% ICC-A, eBL & H1 Customs | In Progress (`261127PVL`) | [AQUA TEAM 5037 Notes](./port-virtual-lab/aqua-team-5037-pvl-notes.md) |
 | **Maritime Shipping & Logistics** | Vessel types, chartering, B/Ls, Incoterms & demurrage (Great Learning) | In Progress | `_started 2026-12-01_` |
 | **Database Agent Development with LangChain** | SQL/database tool-calling agents & query pipelines | In Progress | `_started 2026-12-01_` |
