@@ -279,3 +279,42 @@ Rather than generating disconnected code snippets for manual execution, Claude C
         - **Any other exit code:** Non-blocking error shown to you without stopping the action.
 - **Applied International Trade / Supply Chain Case Scenario**
     - Configuring `.claude/settings.json` for a customs & landed-cost repository with a `PostToolUse` (`"Edit|Write"`) hook to auto-format Python/JSON files (`ruff format` / `prettier`) after edits, and a `PreToolUse` hook (exiting `2` with clear `stderr` guidance) that blocks edits to locked tariff-table snapshots or blocks destructive/unapproved commands while using `$CLAUDE_PROJECT_DIR` for team-shared scripts.
+
+---
+
+## **Supplementary Technical Notes & Quiz Review**
+
+### **Claude Code 101 Course Quiz Review**
+
+- **Question 1 — "Claude Code works as an AI agent. What is an AI agent?"**
+    - **Correct Answer:** AI that takes action to complete goals.
+    - **Core Explanation:** Rather than acting as a static chatbot generating disconnected text snippets or hosting cloud containers, Claude Code operates autonomously across an agentic loop—reading the filesystem, invoking terminal tools, editing code, and evaluating outputs to accomplish tasks.
+- **Question 2 — "What is the recommended workflow for using Claude Code effectively?"**
+    - **Correct Answer:** Explore -> Plan -> Code -> Commit.
+    - **Core Explanation:** Effective development requires gathering codebase context and locking in a concrete plan with success criteria before writing code, verifying changes against test suites, and performing clean-context review before committing.
+- **Question 3 — "How does Claude Code use the CLAUDE.md file?"**
+    - **Correct Answer:** It reads it automatically at the start of every session.
+    - **Core Explanation:** Positioned at the project root, `CLAUDE.md` acts as persistent project memory appended to your prompt, establishing shared build commands, architectural guidelines, and linting rules across all sessions.
+
+### **Python Functional Patterns: Fold (functools.reduce) & lambda**
+
+- **Folding in Python:**
+    - Python does not provide a native `fold` keyword. Left-fold functionality is implemented via `functools.reduce(function, iterable[, initial])`, which folds items into an accumulator.
+    - Related functional utilities include `itertools.accumulate()` (yielding running intermediate totals), built-in specialized reductions (`sum()`, `min()`, `max()`, `any()`, `all()`), and string caseless normalization via `str.casefold()`.
+    - **Best Practice:** Always supply an explicit `initial` value to `reduce()` to guarantee deterministic behavior and prevent unexpected `TypeError` exceptions on empty sequences.
+- **lambda Expressions (`lambda args: expression`):**
+    - Anonymous single-expression functions designed for inline usage, particularly as custom key extractors in `sorted(..., key=lambda ...)`, callback arguments in `functools.reduce()`, `filter()`, `map()`, and lightweight dispatch tables.
+    - Prefer standard `def` definitions whenever docstrings, explicit type annotations, multi-statement branching, or unit tests are necessary. Guard against loop late-binding closures by binding loop variables as default argument values.
+- **Applied Trade & Supply Chain Example:**
+    - Folding landed-cost components (goods subtotal, CIF freight, marine insurance, and TARIC customs duty) into an aggregated total using `functools.reduce(lambda acc, item: acc + item.cost, items, Decimal('0.00'))`, and sorting multi-currency shipment invoices by normalized EUR valuation using `sorted(invoices, key=lambda inv: inv.subtotal * inv.fx_to_eur, reverse=True)`.
+
+### **Code Structuring Across Abstraction Layers: Python vs. C vs. Assembly**
+
+- **Python Layer (High-Level Orchestration & Expressiveness):**
+    - Indentation-delimited block structure, dynamic typing, automatic reference counting/garbage collection, built-in high-level data structures, structured exception handling (`try/except`), and modular runtime imports. Prioritizes rapid business logic expression and agentic scripting.
+- **C Layer (Systemic Control & Deterministic Resources):**
+    - Brace-delimited syntax (`{}`) and semicolon terminators, static type declarations (e.g., `int`, `double`, pointers `*`), explicit heap memory allocation (`malloc`/`free`) versus automatic stack allocation, strict separation of `.h` header declarations from `.c` implementations, and explicit integer error return codes.
+- **Assembly Layer (Hardware Architecture & Register Mechanics — x86-64 System V ABI):**
+    - Sequential CPU opcodes (e.g., `movsd`, `ucomisd`, `addsd`, `cmp`), programmatic jump labels and conditional branches (`jb`, `jne`, `jmp`), typeless general-purpose/SIMD registers and absolute/relative memory addressing, explicit ELF sections (`.text`, `.data`, `.rodata`), and strict hardware calling conventions governing register parameter passage and stack alignment.
+- **Career Takeaway for Technical Operations:**
+    - Modern technical leads and analytics engineers utilize Python for high-velocity ETL pipelines, agentic orchestration, and domain rules; C/Rust for high-throughput calculation engines and native C-extensions; and assembly comprehension to master compiler optimization, CPU memory layouts, and binary execution boundaries.

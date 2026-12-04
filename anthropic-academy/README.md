@@ -13,6 +13,7 @@ Structured notes, prompt design patterns, and small validation experiments from 
 | Building Effective Human-Agent Teams (Beta) | Human-agent collaboration workflows, delegation boundaries & operational evals | Completed (ID `a3e991400e3aacb2de99159973565942`) | [Verify](https://academy.claude.com/verify/a3e991400e3aacb2de99159973565942) |
 | Tool Use with the Messages API | Strict tool schemas, parallel/streamed execution, Code Execution + Files API & prompt caching | Completed (ID `f73020438ae8e576745210380094248d`) | [Verify](https://academy.claude.com/verify/f73020438ae8e576745210380094248d) · [Study Notes](tool-use-messages-api/study-notes.md) |
 | Claude Code 101 | Agentic loop, context hygiene (`/compact`, `/clear`), `CLAUDE.md`, subagents, skills, hooks & MCP | Completed (ID `b77c7b2c53bfacfe94ea6f6e6fc0fa46`) | [Verify](https://academy.claude.com/verify/b77c7b2c53bfacfe94ea6f6e6fc0fa46) · [Study Notes](claude-code-101/study-notes.md) |
+| Claude Platform 101 | Architecture, `messages.create`, managed agents, custom eval loops & trade system pipelines | Study Notes Logged | [Study Notes](claude-platform-101/study-notes.md) |
 | Prompt Engineering / Additional Labs | Clear instructions, XML tags, few-shot examples & verification | In Progress | `_notes pending_` |
 
 ## Experiment Checklist
